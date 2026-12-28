@@ -157,8 +157,8 @@ stack:     [Python, FastAPI, SQL / SQLite / PostgreSQL, HTML, CSS, JavaScript]
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=adsonlima98&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0A1628&title_color=5FA8D3&text_color=C9D4E0&icon_color=5FA8D3&locale=pt-br" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adsonlima98&layout=compact&langs_count=6&hide_border=true&bg_color=0A1628&title_color=5FA8D3&text_color=C9D4E0&locale=pt-br" alt="Top Languages"/>
+<img src="https://raw.githubusercontent.com/adsonlima98/adsonlima98/cards/estatisticas.svg" alt="Estatísticas do GitHub"/>
+<img src="https://raw.githubusercontent.com/adsonlima98/adsonlima98/cards/linguagens.svg" alt="Linguagens mais usadas"/>
 
 <br/>
 
@@ -177,7 +177,7 @@ stack:     [Python, FastAPI, SQL / SQLite / PostgreSQL, HTML, CSS, JavaScript]
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=adsonlima98&theme=nord&no-frame=true&no-bg=true&margin-w=6&column=6" alt="GitHub Trophies"/>
+<img src="https://raw.githubusercontent.com/adsonlima98/adsonlima98/cards/trofeus.svg" width="100%" alt="Troféus do GitHub"/>
 
 </div>
 
