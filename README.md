@@ -24,7 +24,7 @@
 <!-- ===================== SOBRE MIM ===================== -->
 ## Sobre mim
 
-Sou **Gerente de Organização Escolar na rede pública estadual de São Paulo (SEDUC-SP)** e estudante de **Análise e Desenvolvimento de Sistemas na FATEC Carapicuíba**, no 4º semestre.
+Sou **Gerente de Organização Escolar na rede pública estadual de São Paulo (SEDUC-SP)** e estudante de **Análise e Desenvolvimento de Sistemas na FATEC Carapicuíba**, no 5º semestre.
 
 Levo o que aprendo no curso direto para o trabalho. Uso **Python e inteligência artificial para automatizar tarefas** e facilitar a rotina administrativa da escola.
 
@@ -34,9 +34,9 @@ Hoje meu foco está em **automação com Python e IA**, **sistemas internos** e 
 
 ```yaml
 atuação:   Gerente de Organização Escolar — SEDUC-SP
-formação:  ADS — FATEC Carapicuíba (4º semestre)
+formação:  ADS — FATEC Carapicuíba (5º semestre)
 foco:      [automação com Python e IA, sistemas internos, desenvolvimento web]
-stack:     [Python, SQL / SQLite, HTML, CSS, JavaScript]
+stack:     [Python, FastAPI, SQL / SQLite / PostgreSQL, HTML, CSS, JavaScript]
 ```
 
 <br/>
@@ -46,12 +46,14 @@ stack:     [Python, SQL / SQLite, HTML, CSS, JavaScript]
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,sqlite,html,css,js&theme=dark" alt="Tecnologias"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,postgres,html,css,js&theme=dark" alt="Tecnologias"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Python-0A1628?style=flat-square&logo=python&logoColor=5FA8D3"/>
+<img src="https://img.shields.io/badge/FastAPI-0A1628?style=flat-square&logo=fastapi&logoColor=5FA8D3"/>
 <img src="https://img.shields.io/badge/SQL%20%2F%20SQLite-0A1628?style=flat-square&logo=sqlite&logoColor=5FA8D3"/>
+<img src="https://img.shields.io/badge/PostgreSQL-0A1628?style=flat-square&logo=postgresql&logoColor=5FA8D3"/>
 <img src="https://img.shields.io/badge/HTML5-0A1628?style=flat-square&logo=html5&logoColor=5FA8D3"/>
 <img src="https://img.shields.io/badge/CSS3-0A1628?style=flat-square&logo=css3&logoColor=5FA8D3"/>
 <img src="https://img.shields.io/badge/JavaScript-0A1628?style=flat-square&logo=javascript&logoColor=5FA8D3"/>
@@ -66,20 +68,75 @@ stack:     [Python, SQL / SQLite, HTML, CSS, JavaScript]
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>♟️ Lance Certo</h3>
+      <p>Análise de partidas de xadrez no próprio navegador, em português. Busca partidas públicas do Chess.com e do Lichess, analisa com o Stockfish e mostra acertos e erros, com treino e 21 aulas de abertura.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-1B3A5C?style=flat-square&logo=javascript&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/Stockfish-1B3A5C?style=flat-square&logo=lichess&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/Playwright-1B3A5C?style=flat-square&logo=playwright&logoColor=E6EDF3"/>
+      </p>
+      <p>Projeto pessoal · código aberto (GPL v3)</p>
+      <a href="https://github.com/adsonlima98/lance-certo">
+        <img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-5FA8D3?style=for-the-badge&logo=github&logoColor=0A1628" alt="Repositório"/>
+      </a>
+      <a href="https://lance-certo-mocha.vercel.app">
+        <img src="https://img.shields.io/badge/Abrir%20site-1B3A5C?style=for-the-badge&logo=vercel&logoColor=E6EDF3" alt="Abrir site"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌚ Controle Remoto para Spotify</h3>
+      <p>App não oficial para o relógio Amazfit GTS 4 mini que controla o Spotify tocando no celular, no PC ou em outro aparelho, com as capas dos álbuns na tela. Login com PKCE, sem senha nem client secret no código.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-1B3A5C?style=flat-square&logo=javascript&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/Zepp%20OS-1B3A5C?style=flat-square&logo=amazfit&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/Python-1B3A5C?style=flat-square&logo=python&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/Spotify%20API-1B3A5C?style=flat-square&logo=spotify&logoColor=E6EDF3"/>
+      </p>
+      <p>Projeto pessoal · sem ligação com o Spotify AB</p>
+      <a href="https://github.com/adsonlima98/controle-remoto-spotify">
+        <img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-5FA8D3?style=for-the-badge&logo=github&logoColor=0A1628" alt="Repositório"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🏘️ Condo Market</h3>
-      <p>Marketplace interno de condomínio que conecta moradores a prestadores de serviço dentro do próprio condomínio. Tem controles de privacidade, validação de acesso por token e painel administrativo.</p>
+      <p>Marketplace interno de condomínio que conecta moradores a prestadores de serviço do próprio condomínio, com contato pelo WhatsApp. Tem acesso por token, perfis de morador, prestador e admin, e painel administrativo.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-1B3A5C?style=flat-square&logo=python&logoColor=E6EDF3"/>
-        <img src="https://img.shields.io/badge/Streamlit-1B3A5C?style=flat-square&logo=streamlit&logoColor=E6EDF3"/>
-        <img src="https://img.shields.io/badge/SQLite-1B3A5C?style=flat-square&logo=sqlite&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/FastAPI-1B3A5C?style=flat-square&logo=fastapi&logoColor=E6EDF3"/>
         <img src="https://img.shields.io/badge/SQLAlchemy-1B3A5C?style=flat-square&logo=sqlalchemy&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-1B3A5C?style=flat-square&logo=postgresql&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/JavaScript-1B3A5C?style=flat-square&logo=javascript&logoColor=E6EDF3"/>
       </p>
       <p>Projeto de extensão — FATEC Carapicuíba</p>
       <a href="https://github.com/adsonlima98/condomarket">
         <img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-5FA8D3?style=for-the-badge&logo=github&logoColor=0A1628" alt="Repositório"/>
       </a>
+      <a href="https://condomarket-three.vercel.app">
+        <img src="https://img.shields.io/badge/Abrir%20site-1B3A5C?style=for-the-badge&logo=vercel&logoColor=E6EDF3" alt="Abrir site"/>
+      </a>
     </td>
     <td width="50%" valign="top">
+      <h3>📊 Painel SAEB 2025 · URE Itapevi</h3>
+      <p>Painel com os resultados do SAEB 2025 das 57 escolas da URE Itapevi: evolução por disciplina, distância até as metas e ICM por escola, com filtros que podem ser compartilhados por link. Dados da Resolução SEDUC nº 106/2026.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-1B3A5C?style=flat-square&logo=html5&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/CSS3-1B3A5C?style=flat-square&logo=css3&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/JavaScript-1B3A5C?style=flat-square&logo=javascript&logoColor=E6EDF3"/>
+        <img src="https://img.shields.io/badge/D3.js-1B3A5C?style=flat-square&logo=d3&logoColor=E6EDF3"/>
+      </p>
+      <p>Painel informativo, sem valor oficial</p>
+      <a href="https://github.com/adsonlima98/saeb-itapevi">
+        <img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-5FA8D3?style=for-the-badge&logo=github&logoColor=0A1628" alt="Repositório"/>
+      </a>
+      <a href="https://saeb-itapevi.vercel.app">
+        <img src="https://img.shields.io/badge/Abrir%20site-1B3A5C?style=for-the-badge&logo=vercel&logoColor=E6EDF3" alt="Abrir site"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>🗂️ Sistema de Gestão Escolar</h3>
       <p>Sistema que estou desenvolvendo para facilitar e agilizar meu trabalho na rede pública estadual, reunindo todas as informações em um único lugar: cadastro de servidores, certidões e eventos funcionais. Aplicação desktop com banco SQLite local, empacotada como executável.</p>
       <p>
